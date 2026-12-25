@@ -1,35 +1,33 @@
 # Adham Fawzy Alkhateeb
 
-**Computer Science student | Software Engineering | Backend Systems & Algorithms**
+Computer Science at Mansoura University · Codeforces Specialist · Technical Coordinator at CIS Team MU
 
-Mansoura University · B.Sc. Computer Science, expected 2028
+I build backend services in C# and solve optimization problems in C++. My recent projects include planning delivery loads and preventing double bookings in a clinic scheduling system.
 
-[LinkedIn](https://www.linkedin.com/in/adham-alkhateeb-490016347) · [Repositories](https://github.com/Adhamalkhateeb?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/adham-alkhateeb-490016347/) · [Email](mailto:adhamalkhateeb.dev@gmail.com)
 
-I enjoy breaking complex problems into well-defined components, designing reliable applications, and reasoning about correctness and performance. My experience includes backend development on a six-member ERP team, multi-tiered applications, and competitive programming.
+## Selected engineering work
 
-## Selected projects
+### [OptiLogix](https://github.com/AbdulrahmanGhazy/Intelligent-Logistics-Fulfillment-Optimization) · Delivery load optimization
 
-| Project | Engineering focus |
-| --- | --- |
-| [RescueOps](https://github.com/Adhamalkhateeb/RescueOps) | C++20 dispatch simulator; Dijkstra shortest paths, bitmask dynamic programming, route reconstruction and dynamic road updates. |
-| [Bookano](https://github.com/Adhamalkhateeb/Bookano) | ASP.NET Core library management system; four-layer architecture, SQL Server, role-based authorization, optimistic concurrency, idempotency and scheduled notifications. |
-| [StockApp](https://github.com/Adhamalkhateeb/StockAPP-MVC) | Layered ASP.NET Core MVC application; market-data API integration, caching, structured logging and automated tests. |
-| [Driving License Management System](https://github.com/Adhamalkhateeb/Driving-License-Managment-System) | C# desktop application; three-tier architecture, relational database design and licensing workflows. |
+After qualifying individually through a competitive programming contest, I worked on a supply-chain challenge at the [EVA AI Hackathon](https://www.linkedin.com/feed/update/urn:li:activity:7459245252583981056/). A teammate and I later revisited that problem in OptiLogix. The planner chooses quantities that maximize expected margin within a van's volume and item limits, subject to forecast demand.
 
-## Technical skills
+I built the [Python forecasting pipeline](https://github.com/AbdulrahmanGhazy/Intelligent-Logistics-Fulfillment-Optimization/blob/main/scripts/prepare_solver_input.py), connected the C++ bounded-knapsack solver to an ASP.NET Core API and a React 3D dashboard, and stored plan snapshots in SQL Server. I also [checked the solver against exhaustive search on 250 small cases](https://github.com/AbdulrahmanGhazy/Intelligent-Logistics-Fulfillment-Optimization/commit/0ff53f45c2b3ff9889f8e894e412436ed77f7dbd).
 
-- **Languages:** C++, C#, JavaScript, SQL
-- **CS fundamentals:** Data structures, algorithms, complexity analysis, object-oriented design, relational databases
-- **Backend:** ASP.NET Core Web API/MVC, EF Core, REST APIs, authentication and authorization, background jobs
-- **Architecture and reliability:** Clean Architecture, layered systems, SOLID, concurrency, validation, structured logging
-- **Testing and tools:** xUnit, Git, GitHub, Postman, Visual Studio, VS Code, CMake
+### [MediCare](https://github.com/essam-Mo7amed/MediCare-Clinic-Management-Appointment-System) · Clinic scheduling
 
-## Experience & activities
+I implemented appointment booking, rescheduling and cancellation for our DEPI team project. I used transaction-scoped locks to protect doctor and patient availability, and idempotency keys to handle retries. I added [integration tests for competing requests and rollback](https://github.com/essam-Mo7amed/MediCare-Clinic-Management-Appointment-System/commit/627f42516deb336089465d233da5024ab4bcae29) and [release checks in GitHub Actions](https://github.com/essam-Mo7amed/MediCare-Clinic-Management-Appointment-System/commit/1b6822bbe2c07e4305c86da46e0c0d78b5ca996b).
 
-- **Backend Developer Intern, Integra:** contributed to ERP backend features, architecture and REST API integration within a six-member team.
-- **Competitive programming:** Codeforces Specialist; ECPC participant.
-- **Leadership:** Backend Circle Supervisor, CIS Team.
-- **Hackathons:** Tech Verse, first place; IEEE Victoris, Best AI Solution (team awards).
+### [RescueOps](https://github.com/Adhamalkhateeb/RescueOps) · Ambulance dispatch simulation
 
-Interested in software development engineering internships, challenging algorithmic problems and building maintainable systems.
+I combined Dijkstra's shortest paths with bitmask dynamic programming to serve as many incidents as possible, then minimize the longest arrival time. Ambulances starting at the same location share a shortest-path tree within each plan.
+
+### [Jogo](https://github.com/amrhesham-salem/jogo-frontend) · Football talent discovery
+
+I worked on the [player profile backend](https://github.com/amrhesham-salem/jogo-frontend/commit/f0e1a745ae3e953b789ad0b9b6387c4f8a982c13) and [video analysis integration](https://github.com/amrhesham-salem/jogo-frontend/commit/292c84cec619901b6dd186f2ee86d325f5ffe3b6). Our team placed in the top six at the MEGA Team MU hackathon.
+
+## Competitions and leadership
+
+- **[ECPC 2026](https://www.linkedin.com/feed/update/urn:li:activity:7496641454270943232/)** · My team solved five problems and ranked fifth among teams from our college.
+- **TICO** · I contributed to the backend of a programming education app for children. Our team won [first place at Techverse](https://www.linkedin.com/feed/update/urn:li:activity:7518001582853206017/) and [Best AI Solution at IEEE Victoris](https://www.linkedin.com/feed/update/urn:li:activity:7509299087851028480/).
+- **[CIS Team MU](https://github.com/CIS-Team/2026-2027-Roadmaps)** · I coordinate the heads of 10 technical circles and contributed an [eight-module business analysis roadmap](https://github.com/CIS-Team/2026-2027-Roadmaps/pull/7).
